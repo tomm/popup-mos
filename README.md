@@ -57,7 +57,7 @@ bin/unzip.bin v0.4
 Decompressor for PKZip/Windows Zip files (including subdirectories)
 https://github.com/sijnstra/agon-projects/tree/main/unzip
 
-bin/vi.bin v1.08
+bin/vi.bin v1.09
 A port of Busybox VI
 https://github.com/tomm/toms-agon-experiments/tree/main/vi
 
@@ -68,6 +68,14 @@ https://github.com/lennart-benschop/agon-utilities
 bin/gpiovideodriver.bin
 GPIO video driver for Framebuffer MOS
 https://github.com/tomm/vga-ez80
+
+bin/termbench.bin
+A terminal-mode benchmarking tool
+https://github.com/tomm/rusty-vdp/tree/main/agon-tools
+
+bin/vdpbench.bin
+A VDP benchmarking tool
+https://github.com/tomm/rusty-vdp/tree/main/agon-tools
 
 ### files in config/
 config/aed/
@@ -131,6 +139,10 @@ The C library (libc.a), runtime (rt.a) and headers (include/) used by bin/acc.bi
 https://github.com/avalonbits/acc
 
 ### files in mos/
+mos/ansiplay.bin
+See /demos/ansi for files to play
+https://github.com/sijnstra/agon-projects/blob/main/ANSIplay/Release/ansiplay.bin
+
 mos/bootlogo.bin
 Bootlogo showing current screen settings and palette; recommended to add to autoexec.txt
 https://github.com/sijnstra/agon-projects/tree/main/bootlogo
